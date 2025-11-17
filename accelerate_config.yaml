@@ -1,0 +1,13 @@
+# Example accelerate config file for using multiple GPUs / mixed precision.
+distributed_type: MULTI_GPU
+num_machines: 1
+num_processes: 4  # set to number of GPUs per machine
+main_process_ip: null
+main_process_port: null
+machine_rank: 0
+use_cpu: false
+fp16: true
+fp16_full_eval: false
+deepspeed_plugin: null
+rng_seed: 42
+logging_dir: accelerate_logs

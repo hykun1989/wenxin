@@ -1,0 +1,19 @@
+model:
+  base_model: "gemini-2.5-flash"
+  use_api: true
+  api_provider: "gemini"
+  api_key: ""  # 推荐使用环境变量 GEMINI_API_KEY
+training:
+  enable_mock_train: true
+  batch_size: 8
+  lr: 2e-5
+  epochs: 3
+  lora:
+    enabled: true
+    r: 8
+    alpha: 16
+    dropout: 0.05
+data:
+  dataset_path: "data/train.jsonl"
+safety:
+  rejection_phrases_file: "safety/rejection_phrases.json"

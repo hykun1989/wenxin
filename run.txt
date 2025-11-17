@@ -1,0 +1,6 @@
+# 按下面步骤顺序执行
+source .venv/bin/activate
+
+export GEMINI_API_KEY="AIzaSyD_KDqGcbBhiB3GCOmGzG7dMDFuSSNO6OQ"
+
+python scripts/run_demo.py

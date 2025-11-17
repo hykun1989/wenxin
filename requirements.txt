@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+transformers>=4.30.0
+accelerate
+peft
+datasets
+sentence-transformers
+torch>=2.0
+scikit-learn
+safetensors
+PyYAML
+google-genai
+httpx
